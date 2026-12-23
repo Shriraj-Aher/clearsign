@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/.well-known/(.*)", "destination": "/api/index.py" },
+    { "source": "/api/(.*)", "destination": "/api/index.py" },
+    { "source": "/mcp", "destination": "/api/index.py" },
+    { "source": "/mcp/(.*)", "destination": "/api/index.py" },
+    { "source": "/((?!api/|mcp$|mcp/|assets/|\\.well-known/).*)", "destination": "/index.html" }
+  ]
+}

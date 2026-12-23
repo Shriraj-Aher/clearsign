@@ -1,0 +1,10 @@
+.venv/
+node_modules/
+dist/
+clearsign_local.db
+__pycache__/
+*.pyc
+.env
+.env.local
+tsconfig.tsbuildinfo
+Volopay_Product_Tech_Assignment_Final.pdf
